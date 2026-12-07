@@ -201,6 +201,7 @@ async function start() {
     const { text } = await send({ type: "selection" });
     if (text.trim()) el.text.value = text.trim();
   }
+  el.text.focus();
 
   await loadVoices(settings.voiceId);
 }
@@ -233,6 +234,7 @@ function switchTab(name) {
   el.tabTranslate.setAttribute("aria-selected", String(!isTts));
   el.panelTts.hidden = !isTts;
   el.panelTranslate.hidden = isTts;
+  el.text.focus();
 }
 
 el.tabTts.addEventListener("click", () => switchTab("tts"));

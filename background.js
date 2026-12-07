@@ -322,7 +322,9 @@ chrome.contextMenus.onClicked.addListener((info) => {
   if (info.menuItemId === MENU_ID && info.selectionText) speak(info.selectionText);
 });
 
-chrome.commands.onCommand.addListener((command) => {
-  if (command === "speak-selection") handlers.speakSelection();
-  else if (command === "stop-speaking") stop();
+chrome.commands.onCommand.addListener(async (command) => {
+  if (command !== "speak-selection") return;
+  const { status } = await currentState();
+  if (status === "idle") handlers.speakSelection();
+  else stop();
 });

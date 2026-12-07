@@ -75,8 +75,7 @@ Bấm vào icon trên thanh công cụ hoặc thao tác trực tiếp trên tran
 
 ## Phím tắt
 
-- `Alt+S`: Đọc đoạn văn bản đang chọn trên trang.
-- `Alt+X`: Dừng đọc ngay lập tức.
+- `Alt+S`: Đọc đoạn văn bản đang chọn trên trang. Bấm lại lúc đang đọc thì dừng.
 - `Enter` trong ô văn bản của popup: đọc ở tab Đọc, dịch ở tab Dịch. Muốn xuống dòng thì bấm `Shift+Enter`.
 
 ## Giọng đọc

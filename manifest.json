@@ -1,7 +1,7 @@
 {
   "name": "Kiwi Text to Speech",
   "description": "Chuyển nội dung văn bản thành âm thanh",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "manifest_version": 3,
   "icons": {
     "16": "icons/icon16.png",
@@ -53,11 +53,7 @@
   "commands": {
     "speak-selection": {
       "suggested_key": { "default": "Alt+S" },
-      "description": "Đọc đoạn đang chọn"
-    },
-    "stop-speaking": {
-      "suggested_key": { "default": "Alt+X" },
-      "description": "Dừng đọc"
+      "description": "Đọc đoạn đang chọn, bấm lại để dừng"
     }
   }
 }
